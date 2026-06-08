@@ -1,0 +1,77 @@
+/*ESTILOS GENERALES*/
+body {
+    background-color: #f4f6f8;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+}
+
+/*CONTENEDOR PRINCIPAL*/
+.container {
+    max-width: 600px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/*TITULOS*/
+h2 {
+    font-size: 14pt;
+    color: #2b6cb0;
+    border-left: 4px solid #4299e1;
+    padding-left: 10px;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+/*IMPUTS // BOTONES*/
+input {
+    width: 70%;
+    padding: 10px;
+    font-size: 11pt;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #4299e1;
+}
+
+button {
+    width: 25%;
+    padding: 10px;
+    font-size: 11pt;
+    background-color: #4299e1;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 3%;
+
+}
+
+/*RESULTADOS Y LISTAS*/
+#resultado {
+    font-weight: 600;
+    margin-top: 10px;
+    font-size: 11pt;
+}
+
+ol {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+li {
+    padding: 6px 0;
+    border-bottom: 1px dashed #e2e8f0;
+    color: #4a5568;
+}
+
+li:last-child {
+    border-bottom: none;
+}
